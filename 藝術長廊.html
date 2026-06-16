@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART GALLERY | IRIS</title>
+    <style>
+        body {
+            background-color: #fdfdfd;
+            color: #1a1a1a;
+            font-family: 'Helvetica Neue', 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* 導覽列：純文字，極簡 */
+        nav {
+            padding: 40px;
+            text-align: center;
+        }
+        nav a {
+            text-decoration: none;
+            color: #000;
+            margin: 0 15px;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .gallery {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 50px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 100px;
+        }
+
+        .artwork {
+            text-align: center;
+        }
+
+        .artwork img {
+            width: 100%;
+            height: auto;
+            filter: grayscale(100%);
+            transition: 0.6s ease;
+        }
+
+        .artwork img:hover {
+            filter: grayscale(0%);
+            transform: translateY(-10px);
+        }
+
+        .artwork h3 {
+            font-weight: 300;
+            margin-top: 20px;
+            letter-spacing: 1px;
+        }
+
+        .artwork p {
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">首頁</a>
+    </nav>
+
+    <div class="gallery">
+        <div class="artwork">
+            <img src="0521作業.jpg" alt="Artwork 1">
+            <h3>《光化門：榮耀序章》</h3>
+            <p>以光化門為舞台，揭開回歸故事的第一頁。</p>
+        </div>
+
+        <div class="artwork">
+            <img src="0521作業二.jpg" alt="Artwork 2">
+            <h3>《瞬。息》</h3>
+            <p>雙重曝光、記憶、虛實交錯的瞬間。</p>
+        </div>
+
+        <div class="artwork">
+            <img src="0604作業.jpg" alt="Artwork 2">
+            <h3>《物。化》</h3>
+            <p>莊周夢蝶、墨韻、超現實主義、物化、虛實交錯的瞬間。</p>
+        </div>
+
+        <div class="artwork">
+            <img src="期中作業.png" alt="Artwork 2">
+            <h3>《墨。染》</h3>
+            <p>東方美學、色彩、渲染、水墨</p>
+        </div>
+
+        <div class="artwork">
+            <img src="0507作業二.jpg" alt="Artwork 2">
+            <h3>《焚光》</h3>
+            <p>紅色既象徵激情，也代表蛻變的疼痛，在燃燒與重塑之間，尋找最真實的自我。</p>
+        </div>
+
+        <div class="artwork">
+            <img src="0528作業3.JPG" alt="Artwork 2">
+            <h3>《月下浮塔》</h3>
+            <p>東方美學 × 線描藝術 × 五重塔 × 圓月 × 雲海 × 留白構圖 × 禪意哲學 × 神聖空間 × 空靈意境 × 詩意敘事</p>
+        </div>
+
+        <div class="artwork">
+            <img src="0611作業.jpg" alt="Artwork 2">
+            <h3>《幽曇織夢》</h3>
+            <p>以線條捕捉那一瞬的清冷與深遠。</p>
+        </div>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center p-4">
+
+        © 2026 IRIS PORTFOLIO
+
+    </footer>
+
+</body>
+</html>

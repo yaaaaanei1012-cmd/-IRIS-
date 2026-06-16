@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於作品</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400&family=Noto+Serif+TC:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #EBE9E4;
+            color: #333;
+            font-family: 'Noto Sans TC', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            width: 100%;
+            max-width: 600px; 
+            padding: 80px 60px; 
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
+            border-radius: 4px;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        .nav-link {
+            position: absolute;
+            top: 30px;
+            left: 60px; /* 與內文對齊 */
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #AAA;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #333;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            right: 25px;
+            bottom: 25px;
+            border: 1px solid #E0E0E0;
+            pointer-events: none;
+        }
+
+        h2 {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 1.6rem;
+            margin: 0 0 30px 0;
+            color: #2D2D2D;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .section-block {
+            margin-bottom: 60px;
+        }
+
+        .about-text {
+            font-size: 1.05rem;
+            line-height: 2.2;
+            color: #444;
+            text-align: justify;
+        }
+
+        .philosophy-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .philosophy-item {
+            margin-bottom: 35px;
+        }
+
+        .philosophy-item h3 {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 1.2rem;
+            margin: 0 0 10px 0;
+            color: #000;
+        }
+
+        .philosophy-item p {
+            font-size: 0.95rem;
+            color: #666;
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        .philosophy-item:last-child {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #F0F0F0;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #AAA;
+            letter-spacing: 0.3em;
+        }
+
+        @media (max-width: 600px) {
+            .card { padding: 40px 30px; }
+            .nav-link { left: 30px; }
+            .card::before { top: 15px; left: 15px; right: 15px; bottom: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <a href="index.html" class="nav-link">首頁</a>
+
+        <div class="section-block">
+            <h2>About</h2>
+            <div class="about-text">
+                這是一個屬於我的創作空間，這裡匯聚了我對藝術與美感的發想與創作。每一個配色與字體都是經過精心挑選而出，希望在這裡能夠與讀者分享我的藝術世界。
+            </div>
+        </div>
+
+        <div class="section-block">
+            <h2>Philosophy</h2>
+            <div class="philosophy-list">
+                <div class="philosophy-item">
+                    <h3>敘事</h3>
+                    <p>讓沉默的畫面學會說話，使每一道線條都成為故事的註腳。</p>
+                </div>
+                <div class="philosophy-item">
+                    <h3>戲劇</h3>
+                    <p>以光影書寫序章，在明暗交錯之間，讓平凡綻放成為登場。</p>
+                </div>
+                <div class="philosophy-item">
+                    <h3>人文溫度</h3>
+                    <p>願所有創作終將回到人的心上，讓被理解成為最溫柔的共鳴。</p>
+                </div>
+                <div class="philosophy-item">
+                    <h3>以故事為墨，以光影為筆，以人心為紙，描摹每一場關於成長、記憶與共鳴的相遇。</h3>
+                    <p>我相信，好的設計不只被看見，而是在故事的流動、光影的起伏與情感的停駐之中，被人長久記得。</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 IRIS PORTFOLIO
+        </footer>
+    </div>
+
+</body>
+</html>
